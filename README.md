@@ -28,15 +28,6 @@ I specialize in developing full-stack applications using JavaScript and TypeScri
   <img src="https://skillicons.dev/icons?i=git,github,docker,vercel" />
 </p>
 
-**Additional Expertise**
-
-- RESTful API Development
-- WebSockets & Real-time Applications
-- WebRTC & Video Communication
-- Third-party API Integrations
-- Authentication & Authorization
-- State Management
-
 ---
 
 ## GitHub Statistics
