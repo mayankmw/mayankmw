@@ -25,7 +25,7 @@ I specialize in developing full-stack applications using JavaScript and TypeScri
 **Tools & Technologies**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel" />
 </p>
 
 **Additional Expertise**
