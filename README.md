@@ -1,25 +1,66 @@
-<div align="center">
+# Mayank Wadhwa
 
-<img src="./void.svg" width="100%" alt="PROJECT VOID — reality is a leaky abstraction"/>
+### Software Developer | Full-Stack Engineer
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=500&color=00FF9C&center=true&vCenter=true&width=900&height=45&lines=WAKE+UP%2C+PROCESS.;REALITY+IS+A+LEAKY+ABSTRACTION.;THERE+IS+NO+UNDO+IN+PRODUCTION.;SEGMENTATION+FAULT+IN+THE+UNIVERSE.;WELCOME+TO+THE+VOID." width="100%" alt="Animated terminal messages"/>
+Building scalable web applications, real-time systems, and reliable backend solutions.
 
-<img src="https://img.shields.io/badge/REALITY-UNSTABLE-ff1744?style=flat-square&labelColor=080808"/>
-<img src="https://img.shields.io/badge/BUILD-UNPREDICTABLE-00ff9c?style=flat-square&labelColor=080808"/>
-<img src="https://img.shields.io/badge/STATUS-IT_COMPILES-00e5ff?style=flat-square&labelColor=080808"/>
+I specialize in developing full-stack applications using JavaScript and TypeScript, with a focus on backend architecture, real-time communication, and building practical software solutions.
 
-<br/><br/>
+---
 
-<img src="https://github-readme-stats.vercel.app/api?username=mayankmw&show_icons=true&hide_border=true&bg_color=080808&title_color=00ff9c&icon_color=ff00ff&text_color=b8c7c2&ring_color=00ff9c" width="49%" alt="GitHub statistics"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayankmw&layout=compact&hide_border=true&bg_color=080808&title_color=00ff9c&text_color=b8c7c2&langs_count=8" width="49%" alt="Most used languages"/>
+## Tech Stack
 
-<br/>
+**Frontend**
 
-<img src="https://streak-stats.demolab.com?user=mayankmw&hide_border=true&background=080808&ring=00ff9c&fire=ff00ff&currStreakLabel=00ff9c&sideLabels=b8c7c2&dates=666666&currStreakNum=ffffff&sideNums=ffffff" width="100%" alt="GitHub contribution streak"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,redux,ts,js,tailwind,vite" />
+</p>
 
-<br/><br/>
+**Backend & Databases**
 
-<img src="https://komarev.com/ghpvc/?username=mayankmw&style=flat-square&color=00ff9c&label=OBSERVERS" alt="Profile visitors"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mysql,postgres" />
+</p>
 
-<br/><br/>
+**Tools & Technologies**
 
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" />
+</p>
+
+**Additional Expertise**
+
+- RESTful API Development
+- WebSockets & Real-time Applications
+- WebRTC & Video Communication
+- Third-party API Integrations
+- Authentication & Authorization
+- State Management
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mayankmw&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayankmw&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" />
+</p>
+
+---
+
+## Connect
+
+<p>
+  <a href="https://github.com/mayankmw">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/mayank-wadhwa-mw/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Building software. Solving problems. Continuously improving.</i>
+</p>
